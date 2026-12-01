@@ -9,4 +9,6 @@ category='Smartphone'
 
 quantity=1
 
-totalPrice=70000
+print("Product Name : "+name)
+
+totalPrice=90000
