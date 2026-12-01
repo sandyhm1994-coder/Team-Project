@@ -1,7 +1,12 @@
 print("Products are getting added")
 
 
-name='Rohan'
+name='Iphone 18 pro'
 
-price=7000
+price=70000
 
+category='Smartphone'
+
+quantity=1
+
+totalPrice=70000
