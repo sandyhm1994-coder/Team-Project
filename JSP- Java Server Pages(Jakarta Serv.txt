@@ -1,0 +1,43 @@
+JSP- Java Server Pages(Jakarta Server Page)
+- Its a server-side technology,
+- it allows us to write HTML content along with Java Code inside JSP pages
+
+How JSP works
+
+JSP -> JSP translator(Tomcat)->Servlet Source Code->Java Compiler(Embedded Server)
+-> Generates ByteCode->JRE->Executes
+
+JSP Lifecycle
+--------------
+1. Translation- JSP->Servlet
+2. Compilation- Servlet Code is compiled
+3. Class Loading- Container load the generated Servlet Class
+4. Instantiation- Servlet object creation
+5. jspinit()- called once during initialization.
+6. _jspService()- Called for every request to process JSP
+7. jspDestroy()-Called Before the JSP instance is destroyed
+
+
+1.JSP Scripting Elements
+-----------------------
+- Used to write Java Code inside JSP
+3 Types
+-------
+1.Scriptlet: <% Java Code %>- Used to write java code(Logic)
+2.Expression: <%= Java Code %>- Used for displaying data
+3.Declaration : <%!Java code %>- Used to declare and initialize variables
+
+2. Directives<%@ %>
+- Used to provide instructions to the JSP container
+ 3 Types:
+	1. Page Directives
+	2. Include Directives
+	3. Taglib Directives
+
+
+
+
+
+
+
+
