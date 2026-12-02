@@ -3,5 +3,5 @@ print("Products are getting added")
 
 name='Rohan'
 
-name='Hi'
+price=4000
 
